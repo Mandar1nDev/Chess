@@ -9,7 +9,7 @@ public class Rook extends Figure{
     }
 
     @Override
-    public char getUnicodeSymbol() {
-        return color == Color.WHITE ? '♖' : '♜';
+    public String getSymbol() {
+        return "R";
     }
 }

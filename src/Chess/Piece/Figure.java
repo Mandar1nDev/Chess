@@ -11,5 +11,5 @@ public abstract class Figure {
         this.color = color;
         this.coordinates = coordinates;
     }
-    public abstract char getUnicodeSymbol();
+    public abstract String getSymbol();
 }

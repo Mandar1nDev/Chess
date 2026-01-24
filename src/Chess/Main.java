@@ -6,7 +6,7 @@ public class Main {
     public static void main(String[] args) {
         Board board = new Board();
         board.setDefaultPosition();
-
-        int a = 123;
+        BoardRender boardRender = new BoardRender();
+        boardRender.render(board);
     }
 }

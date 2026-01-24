@@ -9,7 +9,7 @@ public class Pawn extends Figure{
     }
 
     @Override
-    public char getUnicodeSymbol() {
-        return color == Color.WHITE ? '♙' : '♟';
+    public String getSymbol() {
+        return "P";
     }
 }
